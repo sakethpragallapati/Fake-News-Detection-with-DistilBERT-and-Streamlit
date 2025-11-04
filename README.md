@@ -1,11 +1,11 @@
-# 🧠 Fake News Detection Dashboard
+# Fake News Detection Dashboard
 
-A **DistilBERT-based Fake News Detection System** built using **PyTorch** and **Streamlit**.  
-This project can identify whether a news article is *Real* or *Fake* and also summarizes real news automatically.
+A DistilBERT-based Fake News Detection System built using PyTorch and Streamlit.  
+This project identifies whether a news article is Real or Fake and automatically summarizes real news articles.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Fake News Dashboard/
@@ -32,7 +32,7 @@ Fake News Dashboard/
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 1. Clone the repository:
    ```bash
@@ -52,37 +52,37 @@ Fake News Dashboard/
    pip install -r requirements.txt
    ```
 
-4. Train your model:
+4. Train the model (optional if you already have a saved model):
    ```bash
    python model.py
    ```
 
-5. Run the Streamlit app:
+5. Run the Streamlit application:
    ```bash
    streamlit run predict.py
    ```
 
 ---
 
-## 🧩 Features
+## Features
 
-- Uses **DistilBERT** for fake news detection.
-- Provides **confidence scores** for predictions.
-- Generates **summaries** for real news using **BART summarizer**.
-- Clean UI built with **Streamlit**.
-- Modular and easy to extend.
-
----
-
-## 🧠 Model Info
-
-- **Base model:** `distilbert-base-uncased`
-- **Summarizer:** `JordiAb/BART_news_summarizer`
-- Trained with ~2000 random samples from dataset.
+- Uses DistilBERT for fake news detection.
+- Displays confidence scores for predictions.
+- Generates concise summaries for real news articles using the BART summarizer.
+- User-friendly dashboard built with Streamlit.
+- Modular design for easy updates and customization.
 
 ---
 
-## 🛠️ Requirements
+## Model Information
+
+- **Base model:** distilbert-base-uncased  
+- **Summarizer model:** JordiAb/BART_news_summarizer  
+- **Dataset:** Approximately 2000 randomly sampled news articles.  
+
+---
+
+## Requirements
 
 ```
 torch
@@ -91,7 +91,15 @@ streamlit
 pandas
 tqdm
 ```
-Install using:
+
+Install the dependencies with:
 ```bash
 pip install -r requirements.txt
 ```
+
+---
+
+## License
+
+This project is intended for educational and research purposes only.  
+© 2025 Fake News Detection Dashboard — All rights reserved.
