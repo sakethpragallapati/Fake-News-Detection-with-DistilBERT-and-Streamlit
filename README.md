@@ -36,8 +36,8 @@ Fake News Dashboard/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/fake-news-dashboard.git
-   cd fake-news-dashboard
+   git clone https://github.com/sakethpragallapati/Fake-News-Detection-with-DistilBERT-and-Streamlit.git
+   cd Fake-News-Detection-with-DistilBERT-and-Streamlit
    ```
 
 2. Create and activate a virtual environment:
